@@ -6,32 +6,32 @@
     "corridor_lower": 14.75
   },
   "kase": {
-    "tonia": 15.03,
-    "twina": 15.36
+    "tonia": 15.05,
+    "twina": 15.35
   },
   "us": {
-    "t3m": 4.26,
-    "t5y": 4.7,
-    "t10y": 4.86,
+    "t3m": 4.27,
+    "t5y": 4.67,
+    "t10y": 4.84,
     "t30y": 5.24
   },
   "bonds": {
-    "de_10y": 3.17
+    "de_10y": 3.16
   },
   "currency": {
-    "usd_kzt": 469.81,
-    "eur_kzt": 504.65,
-    "rub_kzt": 5.644,
-    "try_kzt": 9.174
+    "usd_kzt": 465.94,
+    "eur_kzt": 501.53,
+    "rub_kzt": 5.597,
+    "try_kzt": 9.09
   },
   "commodities": {
-    "oil_price": 77.3,
-    "oil_chg30d": -9.82,
-    "gold_price": 3688.0,
-    "gold_chg30d": -4.28,
-    "silver_price": 42.06,
-    "silver_chg30d": -10.09,
-    "copper_price": 12007.0,
-    "copper_chg30d": -13.47
+    "oil_price": 75.94,
+    "oil_chg30d": -11.41,
+    "gold_price": 3718.1,
+    "gold_chg30d": -3.5,
+    "silver_price": 42.8,
+    "silver_chg30d": -8.52,
+    "copper_price": 11510.5,
+    "copper_chg30d": -15.43
   }
 }
